@@ -1,0 +1,488 @@
+{
+    "users": [
+        {
+            "id": "user-30",
+            "name": "Sandra Rodriguez",
+            "email": "sandra30@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-30",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 45026,
+                "subscribers": 8424,
+                "earnings": 2337.49,
+                "avgReadTime": 8
+            }
+        },
+        {
+            "id": "user-19",
+            "name": "Linda Anderson",
+            "email": "linda19@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-19",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 22198,
+                "subscribers": 7670,
+                "earnings": 838.04,
+                "avgReadTime": 4
+            }
+        },
+        {
+            "id": "user-17",
+            "name": "Patricia Moore",
+            "email": "patricia17@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-17",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 21405,
+                "subscribers": 8266,
+                "earnings": 3036.54,
+                "avgReadTime": 5
+            }
+        },
+        {
+            "id": "user-22",
+            "name": "Susan White",
+            "email": "susan22@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-22",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 13429,
+                "subscribers": 9544,
+                "earnings": 4636.69,
+                "avgReadTime": 2
+            }
+        },
+        {
+            "id": "user-24",
+            "name": "Sarah Martin",
+            "email": "sarah24@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-24",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 36403,
+                "subscribers": 9495,
+                "earnings": 4767.45,
+                "avgReadTime": 10
+            }
+        },
+        {
+            "id": "user-8",
+            "name": "Christopher Davis",
+            "email": "christopher8@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-8",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 16681,
+                "subscribers": 1910,
+                "earnings": 2736.53,
+                "avgReadTime": 3
+            }
+        },
+        {
+            "id": "user-3",
+            "name": "Robert Williams",
+            "email": "robert3@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-3",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 16177,
+                "subscribers": 1509,
+                "earnings": 3611.76,
+                "avgReadTime": 3
+            }
+        },
+        {
+            "id": "user-25",
+            "name": "Karen Thompson",
+            "email": "karen25@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-25",
+            "bio": "Financial expert specialized in Real Estate.",
+            "stats": {
+                "totalViews": 31972,
+                "subscribers": 7695,
+                "earnings": 1358.62,
+                "avgReadTime": 7
+            }
+        },
+        {
+            "id": "user-28",
+            "name": "Betty Robinson",
+            "email": "betty28@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-28",
+            "bio": "Financial expert specialized in Real Estate.",
+            "stats": {
+                "totalViews": 22789,
+                "subscribers": 5524,
+                "earnings": 3614.02,
+                "avgReadTime": 10
+            }
+        },
+        {
+            "id": "user-23",
+            "name": "Jessica Harris",
+            "email": "jessica23@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-23",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 36221,
+                "subscribers": 3314,
+                "earnings": 3994.39,
+                "avgReadTime": 4
+            }
+        },
+        {
+            "id": "user-26",
+            "name": "Nancy Garcia",
+            "email": "nancy26@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-26",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 9696,
+                "subscribers": 1396,
+                "earnings": 4904.74,
+                "avgReadTime": 3
+            }
+        },
+        {
+            "id": "user-6",
+            "name": "Charles Garcia",
+            "email": "charles6@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-6",
+            "bio": "Financial expert specialized in Real Estate.",
+            "stats": {
+                "totalViews": 43947,
+                "subscribers": 2869,
+                "earnings": 848.14,
+                "avgReadTime": 6
+            }
+        },
+        {
+            "id": "user-2",
+            "name": "Michael Johnson",
+            "email": "michael2@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-2",
+            "bio": "Financial expert specialized in Stocks.",
+            "stats": {
+                "totalViews": 47218,
+                "subscribers": 6351,
+                "earnings": 841.46,
+                "avgReadTime": 5
+            }
+        },
+        {
+            "id": "user-29",
+            "name": "Margaret Clark",
+            "email": "margaret29@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-29",
+            "bio": "Financial expert specialized in Stocks.",
+            "stats": {
+                "totalViews": 20338,
+                "subscribers": 4129,
+                "earnings": 254.08,
+                "avgReadTime": 7
+            }
+        },
+        {
+            "id": "user-11",
+            "name": "Anthony Hernandez",
+            "email": "anthony11@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-11",
+            "bio": "Financial expert specialized in Stocks.",
+            "stats": {
+                "totalViews": 17358,
+                "subscribers": 6548,
+                "earnings": 2445.49,
+                "avgReadTime": 3
+            }
+        },
+        {
+            "id": "user-14",
+            "name": "Steven Wilson",
+            "email": "steven14@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-14",
+            "bio": "Financial expert specialized in Real Estate.",
+            "stats": {
+                "totalViews": 2323,
+                "subscribers": 6930,
+                "earnings": 1039.98,
+                "avgReadTime": 7
+            }
+        },
+        {
+            "id": "user-20",
+            "name": "Elizabeth Thomas",
+            "email": "elizabeth20@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-20",
+            "bio": "Financial expert specialized in Stocks.",
+            "stats": {
+                "totalViews": 43686,
+                "subscribers": 5334,
+                "earnings": 2618.06,
+                "avgReadTime": 2
+            }
+        },
+        {
+            "id": "user-5",
+            "name": "Joseph Jones",
+            "email": "joseph5@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-5",
+            "bio": "Financial expert specialized in Real Estate.",
+            "stats": {
+                "totalViews": 17801,
+                "subscribers": 5638,
+                "earnings": 3088.46,
+                "avgReadTime": 2
+            }
+        },
+        {
+            "id": "user-21",
+            "name": "Barbara Jackson",
+            "email": "barbara21@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-21",
+            "bio": "Financial expert specialized in Stocks.",
+            "stats": {
+                "totalViews": 3064,
+                "subscribers": 5898,
+                "earnings": 695.63,
+                "avgReadTime": 5
+            }
+        },
+        {
+            "id": "user-13",
+            "name": "Donald Gonzalez",
+            "email": "donald13@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-13",
+            "bio": "Financial expert specialized in Personal Finance.",
+            "stats": {
+                "totalViews": 32141,
+                "subscribers": 1395,
+                "earnings": 307.86,
+                "avgReadTime": 9
+            }
+        },
+        {
+            "id": "user-4",
+            "name": "David Brown",
+            "email": "david4@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-4",
+            "bio": "Financial expert specialized in Personal Finance.",
+            "stats": {
+                "totalViews": 40251,
+                "subscribers": 720,
+                "earnings": 3137.23,
+                "avgReadTime": 7
+            }
+        },
+        {
+            "id": "user-1",
+            "name": "James Smith",
+            "email": "james1@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-1",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 43760,
+                "subscribers": 8888,
+                "earnings": 4473.82,
+                "avgReadTime": 9
+            }
+        },
+        {
+            "id": "user-12",
+            "name": "Mark Lopez",
+            "email": "mark12@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-12",
+            "bio": "Financial expert specialized in Personal Finance.",
+            "stats": {
+                "totalViews": 26962,
+                "subscribers": 5577,
+                "earnings": 1322.32,
+                "avgReadTime": 9
+            }
+        },
+        {
+            "id": "user-10",
+            "name": "Matthew Martinez",
+            "email": "matthew10@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-10",
+            "bio": "Financial expert specialized in Real Estate.",
+            "stats": {
+                "totalViews": 28321,
+                "subscribers": 2298,
+                "earnings": 3123.39,
+                "avgReadTime": 6
+            }
+        },
+        {
+            "id": "user-9",
+            "name": "Daniel Rodriguez",
+            "email": "daniel9@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-9",
+            "bio": "Financial expert specialized in Real Estate.",
+            "stats": {
+                "totalViews": 26293,
+                "subscribers": 9625,
+                "earnings": 4516.78,
+                "avgReadTime": 7
+            }
+        },
+        {
+            "id": "user-15",
+            "name": "Paul Anderson",
+            "email": "paul15@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-15",
+            "bio": "Financial expert specialized in Real Estate.",
+            "stats": {
+                "totalViews": 30043,
+                "subscribers": 9841,
+                "earnings": 2643.22,
+                "avgReadTime": 7
+            }
+        },
+        {
+            "id": "user-16",
+            "name": "Mary Johnson",
+            "email": "mary16@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-16",
+            "bio": "Financial expert specialized in Personal Finance.",
+            "stats": {
+                "totalViews": 47087,
+                "subscribers": 9821,
+                "earnings": 3643.74,
+                "avgReadTime": 3
+            }
+        },
+        {
+            "id": "user-18",
+            "name": "Jennifer Taylor",
+            "email": "jennifer18@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-18",
+            "bio": "Financial expert specialized in Personal Finance.",
+            "stats": {
+                "totalViews": 20609,
+                "subscribers": 5845,
+                "earnings": 103.44,
+                "avgReadTime": 10
+            }
+        },
+        {
+            "id": "user-27",
+            "name": "Lisa Martinez",
+            "email": "lisa27@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-27",
+            "bio": "Financial expert specialized in Crypto.",
+            "stats": {
+                "totalViews": 41243,
+                "subscribers": 8694,
+                "earnings": 1331.14,
+                "avgReadTime": 9
+            }
+        },
+        {
+            "id": "user-7",
+            "name": "Thomas Miller",
+            "email": "thomas7@camonk.com",
+            "password": "camonk123",
+            "role": "Author",
+            "avatar": "https://i.pravatar.cc/300?u=user-7",
+            "bio": "Financial expert specialized in Personal Finance.",
+            "stats": {
+                "totalViews": 16395,
+                "subscribers": 4805,
+                "earnings": 1543.67,
+                "avgReadTime": 8
+            }
+        }
+    ],
+    "blogs": [
+        {
+            "id": "1",
+            "title": "Mastering the CA Finals: A Strategy Guide",
+            "description": "Exhaustive guide on tackling the most difficult exam in the accounting profession with proven techniques.",
+            "content": "The CA Final examination is the ultimate hurdle in a chartered accountant's journey. Success requires more than just hard work; it requires a strategic approach. 1. Syllabus Prioritization: Focus on high-weightage topics. 2. Conceptual Clarity: Avoid rote learning. 3. Mock Tests: Practice under exam conditions. This article delves into each aspect to help you navigate the challenge efficiently.",
+            "coverImage": "https://images.unsplash.com/photo-1454165833767-027ff33027b6",
+            "author": "Sandra Rodriguez",
+            "authorId": "user-30",
+            "authorImage": "https://i.pravatar.cc/300?u=user-30",
+            "category": [
+                "Exams",
+                "Career"
+            ],
+            "status": "Published",
+            "createdAt": "2026-01-15T10:00:00Z"
+        },
+        {
+            "id": "2",
+            "title": "GST Updates: What Freelancers Need to Know",
+            "description": "Recent changes in GST regulations impacting the gig economy and how to stay compliant.",
+            "content": "The recent GST council meeting introduced several significant changes that directly impact freelancers and independent contractors in India. From revised thresholds to new reporting requirements, staying compliant is crucial to avoid penalties. Key takeaways: 1. Compulsory Registration for specific services. 2. Simplified filing for small earners. 3. Documentation best practices. Understanding these nuances can save you from legal complications and improve your financial planning.",
+            "coverImage": "https://images.unsplash.com/photo-1554224155-6726b3ff858f",
+            "author": "Linda Anderson",
+            "authorId": "user-19",
+            "authorImage": "https://i.pravatar.cc/300?u=user-19",
+            "category": [
+                "Audit",
+                "Finance"
+            ],
+            "status": "Published",
+            "createdAt": "2026-01-10T14:30:00Z"
+        }
+    ]
+}
